@@ -13,3 +13,12 @@ using `Lua`.
 >> [1] I am deliberately avoiding the term `parser` because this is not a _parser_
 >> in the traditional sense. This recognizes a  `yang` _like_ structure (block/nesting) using
 >> `LPeg`, and then rules are applied to make sure that its still _valid_.
+
+# Present state
+
+Can _recognize_/_match_ `yang`s in the wild. Have run this on close to `200` yangs (~`32`KLOC).
+A debugger and indenter included (FWIW).
+
+# Next
+
+Need to add rules to make that `yang`s are valid (based on `RFC6020`)
