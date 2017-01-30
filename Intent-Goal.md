@@ -16,9 +16,13 @@ using `Lua`.
 
 # Present state
 
-Can _recognize_/_match_ `yang`s in the wild. Have run this on close to `200` yangs (~`32`KLOC).
-A debugger and indenter included (FWIW).
+- Can _recognize_/_match_ `yang`s in the wild. Have run this on close to `200` yangs (~`32`KLOC).
+- Rules to make sure `yang`s are valid (based on `RFC6020`)
+- Debug (dump) and indenter included (FWIW).
+- _filter_s can be applied at indent+dump (can cleanup/comment-out etc)
+- A basic auto-completion CLI using `linenoise`
 
 # Next
 
-Need to add rules to make that `yang`s are valid (based on `RFC6020`)
+- Persist data read from CLI (Lua tables?)
+- Support `augment` statements
